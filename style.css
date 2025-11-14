@@ -1,0 +1,114 @@
+body{
+    background-color: rgb(242,244,247);
+}
+
+.first-section{
+    color: rgb(28, 30, 33);
+     font-size: 35px;
+    font-weight: 500;
+     margin-left: 25px;
+     margin-top: -15px;
+}
+
+.form-input{
+   background-color: rgb(255,255,255);
+   width: 360px;
+   height: 300px;
+   border-radius: 7px;
+   padding-top: 20px;
+   padding-left: 20px;
+   margin-top: 120px;
+   margin-left: 100px;
+}
+
+.form-input1{
+    width: 330px;
+    height: 38px;
+    font-size: 17px;
+    border-radius: 5px;
+    border: 2px solid #dddfe2;
+}
+
+.form-input1::placeholder{
+    padding-left: 20px;
+}
+
+.form-input1:focus {
+    border: 1px solid blue;
+    outline: none; 
+}
+
+.form-input2{
+    width: 330px;
+    height: 38px;
+    font-size: 17px;
+    border-radius: 5px;
+    border: 2px solid #dddfe2;
+    margin-top: 10px;
+}
+
+.form-input2::placeholder{
+    padding-left: 20px;
+}
+
+.form-input2:focus {
+    border: 1px solid blue;
+    outline: none; 
+}
+
+.form-input-b{
+    background-color: rgb(8,102,255);
+    color: rgb(255,255,255);
+    border: none;
+    border-radius: 5px;
+     width: 340px;
+    height: 40px;
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.forgot-password{
+    text-decoration: none;
+    color:  rgb(8,102,255);
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.hr{
+    margin-right: 12px;
+    margin-top: 22px;
+}
+
+.create{
+    background-color: rgb(66,183,42);
+    border: none;
+    text-decoration: none;
+    color: white;
+    padding-top: 15px;
+    padding-bottom: 30px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 5px;
+    height: 5px;
+    font-size: 20px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.create-container{
+    border: none;
+    background-color: white;
+    display: flex;
+    justify-self: center;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.hover:hover{
+    text-decoration: underline;
+}
+
+.create-a-page{
+    margin-left: 835px;
+    margin-top: 30px;
+}
